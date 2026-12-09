@@ -161,9 +161,3 @@ Tài liệu này phân rã phạm vi công việc (Work Breakdown Structure – 
 | M4 – Hoàn thành hệ thống | Các thành phần truy xuất, Safety Gate và giao diện được tích hợp | Phiên bản chạy được |
 | M5 – Hoàn thành thực nghiệm | Đánh giá trên Gold Set 100 câu | Bảng đo Recall@k, MRR và an toàn |
 | M6 – Hoàn thành bàn giao | Báo cáo, slide, demo và tài liệu hoàn thiện | Bộ hồ sơ bàn giao |
-
-## 6. Lưu ý khi sử dụng WBS
-- Mỗi gói công việc nên được giao cho một cá nhân hoặc nhóm chịu trách nhiệm cụ thể.
-- Khi lập tiến độ, có thể bổ sung người phụ trách, ngày bắt đầu, ngày kết thúc, thời lượng và trạng thái cho từng mã WBS.
-- Không xem các số liệu mục tiêu là kết quả kiểm thử mới; kết quả thực nghiệm phải lấy từ báo cáo và dữ liệu kiểm thử đã thực hiện.
-- Các thao tác kỹ thuật trên robot thật phải tuân theo quy trình an toàn của nhà máy và do nhân sự có thẩm quyền thực hiện.
